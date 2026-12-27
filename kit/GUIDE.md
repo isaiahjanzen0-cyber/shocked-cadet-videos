@@ -6,6 +6,12 @@ One run = one new history video, 40 to 55 seconds, vertical, checked and posted.
 - If a file called `PAUSED` is in the repository root, stop. Post nothing.
 - Read `log.csv`. Never repeat a topic that is in it, whatever its status, or in the Windsor `tiktok_organic` action history.
 - If a `making` row is under 2 hours old, another run owns that topic: pick a different one.
+- Ten videos a day in total, counted on the Cambridge Bay date, one-time posts included. Before claiming a topic, count today's videos, each one once:
+  - posts in the Windsor `tiktok_organic` action history that succeeded today (its times are UTC, so convert them);
+  - `queued` rows in `log.csv` dated today whose time is still to come;
+  - `making` rows under 2 hours old;
+  - from Dec 29, 2026 until Part 5 is up: today's Shackleton part, if it is not up, not `making` and the 5:37 pm run has not passed. The 5:37 pm run itself leaves this one out of its count.
+  If the count is 10 or more, stop: make nothing, add no row, and say the day is full. Count again just before posting, leaving out all `making` rows. If the day has filled up, do not post: set your row to `skipped` with the reason "day full".
 - Claim your topic first: add a row with status `making`, commit, push. If the push is rejected, pull with rebase and check your topic is still free.
 
 ## 2. Topic
