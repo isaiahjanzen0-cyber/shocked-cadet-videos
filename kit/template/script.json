@@ -1,0 +1,5 @@
+{"speed":1.08,
+ "lines":[{"id":"hook","text":"This is a test of the film kit. It has a man, and a dog.","gap":0.4},
+          {"id":"two","text":"In nineteen fourteen, twenty-eight men went to sea.","gap":0.3}],
+ "numbers":{"nineteen fourteen":"1914","twenty eight":"28"},
+ "pron":{}}

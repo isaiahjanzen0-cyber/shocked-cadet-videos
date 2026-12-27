@@ -1,0 +1,56 @@
+# The Shocked Cadet: how each video is made
+
+One run = one new history video, 40 to 55 seconds, vertical, checked and posted. Quality comes first: a skipped slot is better than a wrong or ugly video.
+
+## 1. Before anything
+- If a file called `PAUSED` is in the repository root, stop. Post nothing.
+- Read `log.csv`. Never repeat a topic that is in it, whatever its status, or in the Windsor `tiktok_organic` action history.
+- If a `making` row is under 2 hours old, another run owns that topic: pick a different one.
+- Claim your topic first: add a row with status `making`, commit, push. If the push is rejected, pull with rebase and check your topic is still free.
+
+## 2. Topic
+- One surprising true story with a clear person, object or event you can draw. Look at what history topics are being talked about now, and at anniversaries today. Vary place, century and mood across the day.
+- Avoid: living people, current politics and conflicts, disputed history told as settled, graphic violence, sexual content, suicide or self-harm, anything mocking a tragedy, brand or film characters, a realistic likeness of a real person (simple woodcut figures are fine).
+- Series: Shackleton's Endurance is in five parts, woodcut, colour `#C9540F`. The 5:37 pm run makes the next part, one part a day, starting Dec 29, 2026 with Part 2, and only if the part before it is `posted` in the log. 2: the ice breaks the ship (abandoned Oct 27, sank Nov 21, 1915). 3: camp on the ice and the boats to Elephant Island. 4: the James Caird to South Georgia. 5: over the mountains and the rescue of all 22 men on Elephant Island. Check every fact again.
+
+## 3. Facts
+- Each factual claim in the script needs two independent reliable sources (museums, archives, universities, encyclopedias, major papers). Keep the list in `facts/<slug>.md` with links.
+- Legends must be called legends. If sources disagree, say so or leave it out. No invented quotes. If the central claim can't be confirmed, drop the topic.
+
+## 4. Script
+- 95 to 125 words, spoken plainly, short sentences. The first line is under 12 words and carries the surprise. End on a turn, a question or a teaser.
+- The `postonce:hook-vault` and `postonce:viral-formats` skills help with the opening and shape, if available.
+
+## 5. Make it
+```
+sh kit/setup.sh                       # prints LIB=<path>
+cp -r kit/template /tmp/film && cd /tmp/film
+# write script.json, then:
+LIB=<path> $LIB/.venv/bin/python voice.py      # narration + word timings (voice 2, never change it)
+# write film.js and mix.py, then look at stills before the full render:
+cd $LIB && node core/render/still.mjs /tmp/film 0 3 8 12 --size 1080x1920      # JPGs land in /tmp/film/stills
+LIB=<path> sh /tmp/film/build.sh /tmp/<slug>.mp4
+```
+- `kit/example-endurance-1/` is the finished standard to match: 10 to 14 shots, each one different, cuts on the spoken word, one orange thing at a time. It predates `base.js`, so use its drawing ideas with the template's `shot(t0, (g,t,k,u)=>…)`.
+- Look: woodcut. Black, paper white and ONE colour, chosen for the story (`color` in makeFilm; it must read on cream paper). Figures sit in `figures.js`: `ship`, `man`, `husky`. Draw new subjects as bold black shapes with a white halo and a few white cuts. Face-on animals and faces read best. Check every new drawing in a still: would a stranger name it in one second?
+- `carve(paint)` turns a grey painting into knife cuts. Use it for skies, land, sea and buildings. Use `block`, `sil`, `line` and `poly` for crisp things in front.
+- Captions are automatic. Keep important things between y 0 and 1000 of the plate, because TikTok's own text covers the bottom.
+- Sound: write a new score each time to fit the story, with effects on the cuts.
+
+## 6. Check, all of it, before posting
+1. Look at `out/overview.jpg` and at full-size stills of the first frame and every new drawing. Fix anything unclear and render again.
+2. 1080x1920, 40 to 58 seconds, sound present, loudness near -14, music 9 dB or more under the voice.
+3. Read the captions word by word against `facts/<slug>.md`. Numbers, dates and names must match.
+4. If it still fails after two fixes, set the row to `skipped` with the reason, and post nothing.
+
+## 7. Post, once
+1. Commit `<slug>.mp4` (under 50 MB) and the facts file to `main`, push, and confirm the raw link returns 200.
+2. Check the Windsor action history again: not already posted.
+3. `tiktok_organic_create_video_post` on the account named "The Shocked Cadet" (id from `get_connectors`), `video_url` = the raw GitHub link, `is_ai_generated` true. Caption: one short line, then five hashtags (`#history #historytok` and three specific ones).
+4. On an error or timeout, look at the action history before anything else. Retry at most once, and only if it is not there. If TikTok or Windsor reports a limit, stop and say so.
+5. Set the row to `posted` with the time, commit, push.
+
+Post nothing else, reply to no comments, change no account settings. Report in two or three lines: title, posted or not, anything the user should know.
+
+## Credits
+Woodcut engine: Lemo-Opuscar by Lemomo (LemoLab), MIT, https://github.com/lemomo-ai/lemo-opuscar. Fonts: Anton and IM Fell English SC, OFL.
