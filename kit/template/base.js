@@ -10,6 +10,7 @@ export function makeFilm({T,color='#C9540F',tail=2.4,X=50,Y=440}){
  const shot=(t0,f)=>{S.push({t0,f});if(t0>0)ev(t0,'cut')};
  const CAPS=[];{let cur=[];const fl=()=>{if(cur.length)CAPS.push(cur);cur=[]};T.words.forEach((w,i)=>{if(cur.length&&cur[0].line!==w.line)fl();cur.push(w);const nx=T.words[i+1],len=cur.map(x=>x.w).join(' ').length;if((/[.,:;?!]$/.test(w.w)&&!/^(Mr|Mrs|Dr|St)\.$/.test(w.w))||cur.length>=3||(nx&&len+nx.w.length+1>17))fl()});fl()}
  const capT=CAPS.map((k,i)=>({k,t0:k[0].t0-.04,t1:Math.min(CAPS[i+1]?CAPS[i+1][0].t0-.04:DUR,k[k.length-1].t1+.55)}));
+ if(capT[0])capT[0].t0=0; // the very first frame (the cover) already has words
  function caption(g,k,t){const C=capT.find(c=>t>=c.t0&&t<c.t1);if(!C)return;g.save();k.save();let fs=138;const tx=C.k.map(w=>w.w.toUpperCase()),sp=30;g.font=`400 ${fs}px Anton`;const W=()=>tx.reduce((a,s)=>a+g.measureText(s).width,0)+sp*(tx.length-1);while(W()>900&&fs>60){fs-=4;g.font=`400 ${fs}px Anton`}
   const pop=1+.07*(1-ss(0,.1,t-C.t0));for(const G of[g,k]){G.translate(540,378);G.scale(pop,pop);G.font=`400 ${fs}px Anton`;G.textAlign='left'}
   let x=-W()/2;C.k.forEach((w,i)=>{const nx=C.k[i+1],on=t>=w.t0-.03&&t<(nx?nx.t0-.03:99),G=on?k:g;G.fillStyle='#000';G.fillText(tx[i],x,0);x+=g.measureText(tx[i]).width+sp});g.restore();k.restore()}

@@ -40,6 +40,7 @@ LIB=<path> sh /tmp/film/build.sh /tmp/<slug>.mp4
 ```
 - `kit/example-endurance-1/` is the finished standard to match: 10 to 14 shots, each one different, cuts on the spoken word, one orange thing at a time. It predates `base.js`, so use its drawing ideas with the template's `shot(t0, (g,t,k,u)=>…)`.
 - Look: woodcut. Black, paper white and ONE colour, chosen for the story (`color` in makeFilm; it must read on cream paper). Figures sit in `figures.js`: `ship`, `man`, `husky`. Draw new subjects as bold black shapes with a white halo and a few white cuts. Face-on animals and faces read best. Check every new drawing in a still: would a stranger name it in one second?
+- `folk.js` has people of any era (`person`, `face`, `crowd`), walking and running cycles, a car, hounds, trees, dust, skies and grounds. Import it as `K` and draw through it first; one red (or other colour) thing: `both(g,k,…)` prints it, `hide(k,…)` puts something in front of it.
 - `carve(paint)` turns a grey painting into knife cuts. Use it for skies, land, sea and buildings. Use `block`, `sil`, `line` and `poly` for crisp things in front.
 - Captions are automatic. Keep important things between y 0 and 1000 of the plate, because TikTok's own text covers the bottom.
 - Sound: write a new score each time to fit the story, with effects on the cuts.
