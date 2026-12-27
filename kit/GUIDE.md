@@ -8,6 +8,7 @@ One run = one new history video, 40 to 55 seconds, vertical, checked and posted.
 - If a `making` row is under 2 hours old, another run owns that topic: pick a different one.
 - Ten videos a day in total, counted on the Cambridge Bay date, one-time posts included. Before claiming a topic, count today's videos, each one once:
   - posts in the Windsor `tiktok_organic` action history that succeeded today (its times are UTC, so convert them);
+  - `posted` rows in `log.csv` dated today that are not in that history (videos that went up through PostOnce);
   - `queued` rows in `log.csv` dated today whose time is still to come, except rows whose note starts with `WAITING FOR FILE`;
   - `making` rows under 2 hours old;
   - from Dec 29, 2026 until Part 5 is up: today's Shackleton part, if it is not up, not `making` and the 5:37 pm run has not passed. The 5:37 pm run itself leaves this one out of its count.
@@ -53,8 +54,14 @@ LIB=<path> sh /tmp/film/build.sh /tmp/<slug>.mp4
 1. Commit `<slug>.mp4` (under 50 MB) and the facts file to `main`, push, and confirm the raw link returns 200.
 2. Check the Windsor action history again: not already posted.
 3. `tiktok_organic_create_video_post` on the account named "The Shocked Cadet" (id from `get_connectors`), `video_url` = the raw GitHub link, `is_ai_generated` true. Caption: one short line, then five hashtags (`#history #historytok` and three specific ones).
-4. On an error or timeout, look at the action history before anything else. Retry at most once, and only if it is not there. If TikTok or Windsor reports a limit, stop and say so.
-5. Set the row to `posted` with the time, commit, push.
+4. On an error or timeout, look at the action history before anything else. Retry at most once, and only if it is not there. If TikTok itself reports a limit or refuses the video, stop and say so: PostOnce would not help.
+5. Backup: PostOnce, only when Windsor clearly did not post this video. "Clearly" means one of these:
+   - the Windsor posting tool was missing or its call was refused, so nothing was ever sent;
+   - Windsor returned an error (an expired connection or a plan limit included), 10 minutes have passed, the action history shows no success for this video, and the account's own video list (`get_data`, `tiktok_organic`, field `video_caption`) does not show it.
+   After a timeout, or if you cannot read both of those lists, do not use PostOnce: set the row to `skipped` with the reason "Windsor unclear" and say so.
+   Before sending, change the row's note to `sending through PostOnce`, commit and push. From then on, never send this video through Windsor again.
+   Then use `create_post` once: only the TikTok account "The Shocked Cadet" (id from `list_accounts`), the same caption and raw link, `platform_options` `ai_generated` true, `publish_mode` `direct` and public privacy (check the tool's schema), and one `idempotency_key`, `<slug>`. If it is unclear whether it worked, look at `get_post` or `list_posts`; never create a second post. If PostOnce is not connected, or the AI label cannot be set, set the row to `skipped` and say what is missing.
+6. Set the row to `posted` with the time, and `through PostOnce` in the note if that is how it went up. Commit, push. For PostOnce, do this only once `get_post` says it is published.
 
 Post nothing else, reply to no comments, change no account settings. Report in two or three lines: title, posted or not, anything the user should know.
 
