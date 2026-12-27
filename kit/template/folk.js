@@ -14,6 +14,8 @@ export const limb=(g,P,w,white,h=5)=>{line(g,P,w+h*2,W);line(g,P,w,B);if(white)l
 export const run=(ph,amp=1)=>{const L=p=>[Math.sin(p)*.95*amp,.25+1.35*amp*Math.max(0,Math.cos(p))];return{legs:[L(ph),L(ph+Math.PI)],a:[-Math.sin(ph)*.95*amp-.15,1.45],b:[Math.sin(ph)*.95*amp-.15,1.45],bob:-Math.abs(Math.cos(ph))*9*amp}};
 export const walk=ph=>{const L=p=>[Math.sin(p)*.42,.08+.5*Math.max(0,Math.cos(p))];return{legs:[L(ph),L(ph+Math.PI)],a:[-Math.sin(ph)*.4,.25],b:[Math.sin(ph)*.4,.25],bob:-Math.abs(Math.cos(ph))*3}};
 export const hats={
+ none:(g,c,d)=>{},
+ mob:(g,c,d)=>{blob(g,[[-25,30],[-36,22],[-40,-8],[-30,-42],[0,-56],[30,-42],[40,-8],[36,22],[25,30],[23,4],[17,-14],[0,-20],[-17,-14],[-23,4]],c,d)},
  cap:(g,c,d)=>{blob(g,[[-28,-12],[-26,-30],[-4,-40],[20,-32],[24,-18],[0,-16]],c,d);line(g,[[18,-19],[40,-15]],6+d,c)},
  bowler:(g,c,d)=>{blob(g,[[-24,-16],[-24,-46],[0,-56],[24,-46],[24,-16]],c,d);line(g,[[-36,-18],[36,-18]],8+d,c)},
  top:(g,c,d)=>{poly(g,[[-22,-18],[-25,-76],[25,-76],[22,-18]],c);if(d)line(g,[[-22,-18],[-25,-76],[25,-76],[22,-18]],d,c);line(g,[[-38,-18],[38,-18]],8+d,c)},
@@ -48,7 +50,7 @@ export function person(g,k,o){const {x,y,s=1,f=1,lean=0,headA=0,legs=[[.12,.05],
   if(o.sleep)line(g,[[11,-2],[20,-1]],3.5,B);else if(o.dizzy){line(g,[[11,-8],[20,1]],3.5,B);line(g,[[20,-8],[11,1]],3.5,B)}else{line(g,[[16,-7],[16,-1]],5,B);line(g,[[9,-15],[21,-14+(o.brow||0)]],3.4,B)}
   if(o.open)disc(g,19,17,5,B);else line(g,[[14,17],[23,16]],3,B);if(o.stache)blob(g,[[8,17],[18,8],[31,12],[30,18],[20,15]],B);
   if(o.beard)blob(g,[[-12,8],[-2,12],[12,14],[26,13],[25,26],[12,42],[-6,32]],B);
-  if(H){H(g,B,o.white?7:0);if(o.white)H(g,W,0);else line(g,hat==='bonnet'?[[-30,-14],[-20,-32]]:[[-17,hat==='top'?-30:-25],[-14,hat==='cap'||hat==='beret'?-32:-38]],3,W);if(hat==='chef')for(const X of[-10,2,14])line(g,[[X,-20],[X,-32]],2.6,B)}});
+  if(H&&hat!=='none'){H(g,B,o.white?7:0);if(o.white)H(g,W,0);else line(g,hat==='bonnet'?[[-30,-14],[-20,-32]]:[[-17,hat==='top'?-30:-25],[-14,hat==='cap'||hat==='beret'?-32:-38]],3,W);if(hat==='chef')for(const X of[-10,2,14])line(g,[[X,-20],[X,-32]],2.6,B)}});
  const A=arm(a);if(o.hold)at(g,k,A[2][0],A[2][1],1,0,o.hold);
  });}
 // big face, front on, about 420 tall at s=1, centre of the head at the origin. A type, never a likeness.
