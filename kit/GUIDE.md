@@ -8,7 +8,7 @@ One run = one new history video, 40 to 55 seconds, vertical, checked and posted.
 - If a `making` row is under 2 hours old, another run owns that topic: pick a different one.
 - Ten videos a day in total, counted on the Cambridge Bay date, one-time posts included. Before claiming a topic, count today's videos, each one once:
   - posts in the Windsor `tiktok_organic` action history that succeeded today (its times are UTC, so convert them);
-  - `queued` rows in `log.csv` dated today whose time is still to come;
+  - `queued` rows in `log.csv` dated today whose time is still to come, except rows whose note starts with `WAITING FOR FILE`;
   - `making` rows under 2 hours old;
   - from Dec 29, 2026 until Part 5 is up: today's Shackleton part, if it is not up, not `making` and the 5:37 pm run has not passed. The 5:37 pm run itself leaves this one out of its count.
   If the count is 10 or more, stop: make nothing, add no row, and say the day is full. Count again just before posting, leaving out all `making` rows. If the day has filled up, do not post: set your row to `skipped` with the reason "day full".
