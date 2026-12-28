@@ -1,0 +1,13 @@
+# The first night at the Lumière cinema, Paris, 28 December 1895
+Sources: [Who's Who of Victorian Cinema: Antoine Lumière](https://www.victorian-cinema.net/antoinelumiere) (VA), [same: Clément-Maurice](https://www.victorian-cinema.net/clementmaurice) (VC), [McGill, La première séance](https://www.lecerveau.ca/flash/capsules/articles_pdf/premiere_seance.pdf) (MG), [TCM](https://www.tcm.com/articles/651203/lumieres-first-picture-shows-1895-1897) (T), [Inquirer, 125 years](https://entertainment.inquirer.net/?p=400315) (I), [Malay Mail](https://www.malaymail.com/news/showbiz/2020/12/29/125-years-ago-the-first-public-cinema-screening-in-france-was-held/1935643) (same report as I), [National Geographic](https://www.nationalgeographic.com/history/history-magazine/article/creation-of-the-motion-picture-lumiere-brothers) (NG), [Atlas Obscura](https://atlasobscura.com/articles/did-a-silent-film-about-a-train-really-cause-audiences-to-stampede) (AO), [Wikipedia: the train film](https://en.wikipedia.org/wiki/L%27Arriv%C3%A9e_d%27un_train_en_gare_de_La_Ciotat) (WT), [Wikipedia: the Lumières](https://en.wikipedia.org/wiki/Auguste_and_Louis_Lumi%C3%A8re) (WL), [Guinness](https://www.guinnessworldrecords.com/world-records/first-cinema-in-operation) (G)
+- Basement room (Salon Indien) of the Grand Café, 28 December 1895: VA, I, WL, NG
+- Owner refused 20 percent: VA, I, T. Wanted a flat 30 francs a day: VA, VC, MG, T
+- He had little confidence in it / feared losing money ("scared off"): I, MG
+- 33 paying visitors, one franc each: VA, MG, T. G says 35; the three film-history accounts say 33
+- Factory gate film opened the show, closed gate first: T; first on the list in WL
+- About 2,000 a day within three weeks: VA (2,000 francs a day), I (2,000 to 2,500 tickets a day). At one franc a seat, 20 percent is about 400 francs: our own sum, hence "about"
+- No report of a panic at the train film: AO and WT (historians Martin Loiperdinger and Stephen Bottomore). The script says "probably a legend"
+- Train film not on the bill that night: WT, WL (list of ten films), T (added later). G says it was shown, but the surviving list of ten films does not have it
+- Description only: Boulevard des Capucines: VA, I, T. Ten films, each under a minute: WL, I. Méliès in the audience that day: VA, NG. Clément-Maurice took the money: VC, T. Train film shown in 1896: AO, NG, WT
+- "The Lumière family": father Antoine arranged the show, the sons' machine: VA, WL
+- The owner's face, the coins, the curtains, the sign in the basement and the running crowd are illustrations. Programme titles are plain English versions of the list in WL
