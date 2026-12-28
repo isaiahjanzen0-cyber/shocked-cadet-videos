@@ -26,6 +26,8 @@ One run = one new history video, 40 to 55 seconds, vertical, checked and posted.
 
 ## 4. Script
 - 95 to 125 words, spoken plainly, short sentences. The first line is under 12 words and carries the surprise. End on a turn, a question or a teaser.
+- Write three different first lines and keep the strongest. Start with the person or the strange thing, never with a date or a place ("One soldier in the Polish army was a bear", not "In 1895, a café owner..."). The year can come in the second sentence.
+- Read the script once as a stranger: cut any sentence that brings no new fact, picture or turn.
 - The `postonce:hook-vault` and `postonce:viral-formats` skills help with the opening and shape, if available.
 
 ## 5. Make it
@@ -46,7 +48,10 @@ LIB=<path> sh /tmp/film/build.sh /tmp/<slug>.mp4
 - Captions are automatic. Keep important things between y 0 and 1000 of the plate, because TikTok's own text covers the bottom.
 - Sound: write a new score each time to fit the story, with effects on the cuts.
 
+- Pace: the picture changes clearly within the first 3 seconds, then at least every 4.5 seconds, the last shot included. Something moves in every shot. Do not use the same drawing twice unless something in it has changed.
+
 ## 6. Check, all of it, before posting
+0. Run `python3 kit/check.py /tmp/<slug>.mp4` (under a minute). Fix every `FAIL`. For each `LOOK`, watch that moment and fix it, unless holding still is clearly the better choice. Then open the two pictures it saves, the first 3 seconds and one frame per picture change, and judge them as a stranger scrolling past: is the surprise clear without sound, and is every drawing clear? Nobody else watches the video before it goes out, so this look is the review.
 1. Look at `out/overview.jpg` and at full-size stills of the first frame and every new drawing. Fix anything unclear and render again.
 2. 1080x1920, 40 to 58 seconds, sound present, loudness near -14, music 9 dB or more under the voice.
 3. Read the captions word by word against `facts/<slug>.md`. Numbers, dates and names must match.
