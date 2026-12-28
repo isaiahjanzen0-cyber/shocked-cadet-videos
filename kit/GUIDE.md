@@ -53,9 +53,9 @@ LIB=<path> sh /tmp/film/build.sh /tmp/<slug>.mp4
 4. If it still fails after two fixes, set the row to `skipped` with the reason, and post nothing.
 
 ## 7. Post, once
-1. Commit `<slug>.mp4` (under 50 MB) and the facts file to `main`, push, and confirm the raw link returns 200.
+1. Commit the facts file to `main` and push. Do not commit the video to `main`: it would make the repository too big. Store it with `sh kit/store.sh /tmp/<slug>.mp4` instead. That puts it (under 50 MB) on this month's video branch, checks the public link and prints it as `URL=<link>`. If the script fails twice, commit the video to `main` as before, use its raw link once it returns 200, and say so in the row's note. Videos already on `main` stay there, because scheduled posts link to them. Never delete a video branch or a stored video.
 2. Check the Windsor action history again: not already posted.
-3. `tiktok_organic_create_video_post` on the account named "The Shocked Cadet" (id from `get_connectors`), `video_url` = the raw GitHub link, `is_ai_generated` true. Caption, in this order (2,200 characters at most in total; count them):
+3. `tiktok_organic_create_video_post` on the account named "The Shocked Cadet" (id from `get_connectors`), `video_url` = the link from step 1, `is_ai_generated` true. Caption, in this order (2,200 characters at most in total; count them):
    - a hook line;
    - a long description, 80 to 150 words in short paragraphs: who, what, where and when, one or two details the video leaves out, and a closing question. Use the words people would search for. Every fact in it needs the same two sources as the narration, listed in `facts/<slug>.md`. Legends stay called legends;
    - exactly 20 different hashtags. The five strongest go first: `#history #historytok`, one mid-size tag that fits (`#weirdhistory`, `#historyfacts`, `#onthisday`...) and two for this story's own subject, person or place. Then 15 more that truly fit: the place, the century, the people, the theme, history learning. Real tags people search, nothing unrelated, not the same 20 every time.
@@ -66,7 +66,7 @@ LIB=<path> sh /tmp/film/build.sh /tmp/<slug>.mp4
    - Windsor returned an error (an expired connection or a plan limit included), 10 minutes have passed, the action history shows no success for this video, and the account's own video list (`get_data`, `tiktok_organic`, field `video_caption`) does not show it.
    After a timeout, or if you cannot read both of those lists, do not use PostOnce: set the row to `skipped` with the reason "Windsor unclear" and say so.
    Before sending, change the row's note to `sending through PostOnce`, commit and push. From then on, never send this video through Windsor again.
-   Then use `create_post` once: only the TikTok account "The Shocked Cadet" (id from `list_accounts`), the same caption and raw link, `platform_options` `ai_generated` true, `publish_mode` `direct` and public privacy (check the tool's schema), and one `idempotency_key`, `<slug>`. If it is unclear whether it worked, look at `get_post` or `list_posts`; never create a second post. If PostOnce is not connected, or the AI label cannot be set, set the row to `skipped` and say what is missing.
+   Then use `create_post` once: only the TikTok account "The Shocked Cadet" (id from `list_accounts`), the same caption and link, `platform_options` `ai_generated` true, `publish_mode` `direct` and public privacy (check the tool's schema), and one `idempotency_key`, `<slug>`. If it is unclear whether it worked, look at `get_post` or `list_posts`; never create a second post. If PostOnce is not connected, or the AI label cannot be set, set the row to `skipped` and say what is missing.
 6. Set the row to `posted` with the time, and `through PostOnce` in the note if that is how it went up. Commit, push. For PostOnce, do this only once `get_post` says it is published.
 
 Post nothing else, reply to no comments, change no account settings. Report in two or three lines: title, posted or not, anything the user should know.
