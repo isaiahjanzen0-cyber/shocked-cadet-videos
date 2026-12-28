@@ -55,7 +55,10 @@ LIB=<path> sh /tmp/film/build.sh /tmp/<slug>.mp4
 ## 7. Post, once
 1. Commit `<slug>.mp4` (under 50 MB) and the facts file to `main`, push, and confirm the raw link returns 200.
 2. Check the Windsor action history again: not already posted.
-3. `tiktok_organic_create_video_post` on the account named "The Shocked Cadet" (id from `get_connectors`), `video_url` = the raw GitHub link, `is_ai_generated` true. Caption: one short line, then five hashtags (`#history #historytok` and three specific ones).
+3. `tiktok_organic_create_video_post` on the account named "The Shocked Cadet" (id from `get_connectors`), `video_url` = the raw GitHub link, `is_ai_generated` true. Caption, in this order:
+   - one short hook line;
+   - one plain sentence with the words people would search for: who or what, the place and the year, all backed by the facts file;
+   - exactly five hashtags, always all five. TikTok allows five per post, so a sixth could be ignored or get the post refused. Use `#history #historytok`, one mid-size tag that fits (`#weirdhistory`, `#historyfacts`, `#onthisday`, `#ancienthistory`, `#ww2`...), and two for this story's own subject, person or place (`#shackleton`, `#giraffe`). Real words people search, no made-up tags, no unrelated trending tags. Do not reuse the same last three on every video.
 4. On an error or timeout, look at the action history before anything else. Retry at most once, and only if it is not there. If TikTok itself reports a limit or refuses the video, stop and say so: PostOnce would not help.
 5. Backup: PostOnce, only when Windsor clearly did not post this video. "Clearly" means one of these:
    - the Windsor posting tool was missing or its call was refused, so nothing was ever sent;
