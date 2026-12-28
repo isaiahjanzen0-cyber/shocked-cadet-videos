@@ -6,3 +6,4 @@ Sources: [Atlas Obscura](https://atlasobscura.com/articles/michigan-pizza-funera
 - 18-foot hole, public invited, governor came and spoke: A, W, N
 - Red flowers for sauce, white for cheese, fresh pizza served: A, W, N
 - "Maybe they just didn't like my pizzas" (to an AP reporter): R, S
+- March 5, 1973; United Canning, Ohio, January 1973; Governor William Milliken; red gladioli and white carnations; sued the cannery and was awarded money: A, W

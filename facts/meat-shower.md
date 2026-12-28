@@ -7,3 +7,4 @@ Sources: [Scientific American](https://www.scientificamerican.com/article/the-gr
 - Lung, muscle and cartilage under the microscope: S, M, W
 - Vultures throwing up in flight is the best guess, not proved: S, M, W
 - A piece is kept at Transylvania University's museum, Lexington, Kentucky: M, W
+- Olympia Springs, Bath County; most pieces about 2 by 2 inches; Leopold Brandeis said nostoc, but there had been no rain: S, W
