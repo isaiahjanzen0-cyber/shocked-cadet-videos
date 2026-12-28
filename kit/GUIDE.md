@@ -45,13 +45,14 @@ LIB=<path> sh /tmp/film/build.sh /tmp/<slug>.mp4
 - `folk.js` has people of any era (`person`, `face`, `crowd`), walking and running cycles, a car, hounds, trees, dust, skies and grounds. Import it as `K` and draw through it first; one red (or other colour) thing: `both(g,k,…)` prints it, `hide(k,…)` puts something in front of it.
 - `bandkit.py` saves writing a mix from zero: `from bandkit import *` gives word times (`wt`), chords (`CH`), `comp(t0,t1,chords,beat,steps,bass,chord,melody,…)` for any backing pattern, and `effects()`, which plays a sound for each event name used in film.js (it prints any name it has no sound for). End with `master(silences=[…])`.
 - `carve(paint)` turns a grey painting into knife cuts. Use it for skies, land, sea and buildings. Use `block`, `sil`, `line` and `poly` for crisp things in front.
-- Captions are automatic. Keep important things between y 0 and 1000 of the plate, because TikTok's own text covers the bottom.
+- Captions are automatic. Keep faces, signs and whatever the story is about between y 0 and 1000 of the plate, and below y 400 no further right than x 850: TikTok's own text covers the bottom and its buttons the right side. Put the surprise itself above y 800. Scenery can fill the whole plate.
 - Sound: write a new score each time to fit the story, with effects on the cuts.
 
+- HyperFrames' editing guides are installed by `kit/setup.sh` (it prints `HF_GUIDES=<path>`). Before writing film.js, read `types/vertical.md` and `motion.md` there, up to its "Transitions with a cause" table. Use them for how things move: arrive slowly, leave quickly, start the next thing before the last one stops, hold still 0.3 to 0.75 seconds before the payoff, and never let everything drift or pulse. This guide wins where they differ, on the look, captions and sound above all. Keep drawing and rendering with this kit. Send HyperFrames no usage notes or feedback, sign in to nothing there, and do not update it.
 - Pace: the picture changes clearly within the first 3 seconds, then at least every 4.5 seconds, the last shot included. Something moves in every shot. Do not use the same drawing twice unless something in it has changed.
 
 ## 6. Check, all of it, before posting
-0. Run `python3 kit/check.py /tmp/<slug>.mp4` (under a minute). Fix every `FAIL`. For each `LOOK`, watch that moment and fix it, unless holding still is clearly the better choice. Then open the two pictures it saves, the first 3 seconds and one frame per picture change, and judge them as a stranger scrolling past: is the surprise clear without sound, and is every drawing clear? Nobody else watches the video before it goes out, so this look is the review.
+0. Run `python3 kit/check.py /tmp/<slug>.mp4` (under a minute). Fix every `FAIL`. For each `LOOK`, watch that moment and fix it, unless holding still is clearly the better choice. Then open the two pictures it saves, the first 3 seconds and one frame per picture change, and judge them as a stranger scrolling past: is the surprise clear without sound, and is every drawing clear, and is anything important under the grey areas, where TikTok puts its text and buttons? Then follow section 2 of `review.md` in the HyperFrames guides: say in one sentence what each picture shows, and fix the ones that need explaining. Nobody else watches the video before it goes out, so this look is the review.
 1. Look at `out/overview.jpg` and at full-size stills of the first frame and every new drawing. Fix anything unclear and render again.
 2. 1080x1920, 40 to 58 seconds, sound present, loudness near -14, music 9 dB or more under the voice.
 3. Read the captions word by word against `facts/<slug>.md`. Numbers, dates and names must match.
@@ -77,4 +78,4 @@ LIB=<path> sh /tmp/film/build.sh /tmp/<slug>.mp4
 Post nothing else, reply to no comments, change no account settings. Report in two or three lines: title, posted or not, anything the user should know.
 
 ## Credits
-Woodcut engine: Lemo-Opuscar by Lemomo (LemoLab), MIT, https://github.com/lemomo-ai/lemo-opuscar. Fonts: Anton and IM Fell English SC, OFL.
+Cut detection and editing guides: HyperFrames by HeyGen, Apache-2.0, https://github.com/heygen-com/hyperframes. Woodcut engine: Lemo-Opuscar by Lemomo (LemoLab), MIT, https://github.com/lemomo-ai/lemo-opuscar. Fonts: Anton and IM Fell English SC, OFL.

@@ -2,7 +2,7 @@
 """Measures a finished film before posting: python3 kit/check.py /tmp/<slug>.mp4
 FAIL = fix and render again. LOOK = watch that moment and decide. Also saves two pictures
 next to the film: <slug>-opening.jpg (first 3 seconds) and <slug>-cuts.jpg (one frame per picture change)."""
-import json, re, subprocess, sys
+import json, os, re, subprocess, sys
 
 f = sys.argv[1]
 base = f.rsplit(".", 1)[0]
@@ -45,24 +45,33 @@ for s, d in zip(re.findall(r"freeze_start: ([\d.]+)", log), re.findall(r"freeze_
     looks.append(f"picture stands still for {float(d):.1f} s from {float(s):.1f} s: give it movement")
 
 cuts = [0.0]  # flashes and fast movement inside a shot count as one cut
-last = -1.0
-for t in map(float, re.findall(r"pts_time:([\d.]+)", log)):
-    if t - last > 0.5 and t - cuts[-1] > 0.5:
-        cuts.append(t)
-    last = t
+hf = os.path.join(os.environ.get("HYPERFRAMES_HOME", os.path.expanduser("~/hyperframes")), "node_modules/hyperframes/bin/hyperframes.mjs")
+try:  # HyperFrames tells real cuts from fast movement
+    p = subprocess.run(["node", hf, "measure", "cuts", f, "--json"], capture_output=True, text=True, timeout=120,
+                       env={**os.environ, "HYPERFRAMES_NO_TELEMETRY": "1", "DO_NOT_TRACK": "1"})
+    cuts += [c["t"] for c in json.loads(p.stdout)["cuts"]]
+    how = "HyperFrames"
+except (OSError, ValueError, KeyError, subprocess.TimeoutExpired):
+    how, last = "ffmpeg, less exact", -1.0
+    for t in map(float, re.findall(r"pts_time:([\d.]+)", log)):
+        if t - last > 0.5 and t - cuts[-1] > 0.5:
+            cuts.append(t)
+        last = t
 for a, b in zip(cuts, cuts[1:] + [dur]):
     if a == 0 and b > 3:
         looks.append(f"first picture change is at {b:.1f} s: something big must happen before 3 s")
     elif b - a > 4.5:
         looks.append(f"same picture from {a:.1f} to {b:.1f} s: cut it, or make something new happen")
 
-run("ffmpeg", "-v", "error", "-y", "-i", f, "-vf", "fps=2,scale=360:-2,tile=6x1", "-frames:v", "1", f"{base}-opening.jpg")
+# grey = roughly where TikTok puts its own text (bottom) and buttons (right)
+COVER = "drawbox=x=0:y=1440:w=1080:h=480:color=gray@0.55:t=fill,drawbox=x=900:y=840:w=180:h=600:color=gray@0.55:t=fill,"
+run("ffmpeg", "-v", "error", "-y", "-i", f, "-vf", COVER + "fps=2,scale=360:-2,tile=6x1", "-frames:v", "1", f"{base}-opening.jpg")
 mids = [min(a + 0.6 * (b - a), dur - 0.2) for a, b in zip(cuts, cuts[1:] + [dur])]
 pick = "+".join(f"between(t,{m:.3f},{m + 0.0415:.3f})" for m in mids)
-run("ffmpeg", "-v", "error", "-y", "-i", f, "-vf", f"select='{pick}',scale=270:-2,tile=8x{-(-len(mids) // 8)}",
+run("ffmpeg", "-v", "error", "-y", "-i", f, "-vf", COVER + f"select='{pick}',scale=270:-2,tile=8x{-(-len(mids) // 8)}",
     "-fps_mode", "vfr", "-frames:v", "1", f"{base}-cuts.jpg")
 
-print(f"{dur:.1f} s, {len(cuts)} picture changes found. Pictures: {base}-opening.jpg, {base}-cuts.jpg")
+print(f"{dur:.1f} s, {len(cuts)} picture changes found ({how}). Pictures: {base}-opening.jpg, {base}-cuts.jpg")
 for x in fails:
     print("FAIL ", x)
 for x in looks:
