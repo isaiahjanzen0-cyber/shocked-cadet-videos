@@ -1,0 +1,14 @@
+# The arrow stork (Pfeilstorch), 1822
+Sources: [University of Rostock, Zoological Collection](https://www.zoologie.uni-rostock.de/en/zoological-collection/) (UR), [Audubon](https://www.audubon.org/magazine/what-gruesome-stork-taught-us-about-bird-migration) (AU), [Planet Wissen](https://www.planet-wissen.de/natur/voegel/stoerche/stoerche-flugrouten-afrika-100.html) (PW), [Nordkurier](https://www.nordkurier.de/regional/mecklenburg-vorpommern/einzigartiger-fund-an-der-ostsee-der-storch-mit-dem-pfeil-der-die-wissenschaft-veraenderte-4245078) (NK), [Atlas Obscura](https://atlasobscura.com/places/zoological-collection-university-rostock) (AO), [Country Life](https://countrylife.co.uk/nature/curious-questions-stork-spear-neck-solve-mystery-migration-birds-210144) (CL), [MIT Press Reader](https://thereader.mitpress.mit.edu/when-birds-migrated-to-the-moon/) (MP), [History Today](https://www.historytoday.com/node/54430) (HT), [Mental Floss](https://mentalfloss.com/article/76208/how-stork-solved-scientific-mystery) (MF), [Amusing Planet](https://www.amusingplanet.com/2021/08/the-arrow-stork.html) (AP), [Engines of Our Ingenuity, University of Houston](https://engines.egr.uh.edu/episode/2228) (EN), [Wikipedia, Pfeilstorch](https://en.wikipedia.org/wiki/Pfeilstorch) (W), [Wikipedia, Olaus Magnus](https://en.wikipedia.org/wiki/Olaus_Magnus) (WO)
+- White stork shot in 1822 in Mecklenburg, northern Germany, with the spear already through its neck: AU, AO, MF, NK. Date 21 May and the Bothmer estate near Klütz: AO, NK (date), PW (estate). MP prints 1882, a misprint against all the others
+- Spear about 30 inches (75 to 80 cm): AU, CL, AP (30 in); PW, AO, MF (80 cm); W (75 cm). Some sources say arrow, some spear
+- Wood from Africa: CL (African wood), AU (tropical wood, Upper Nile); central African spear: PW, AO, W, MP
+- People argued about where birds went in autumn: MP, HT, AO, NK
+- Aristotle, some birds turn into others: MP, MF, EN; redstart into robin: EN, AP
+- Olaus Magnus, 1555, swallows winter in water and mud: HT, EN, AP, CL ("Archbishop of Uppsala"). Swedish, titular archbishop, in exile: WO, CL
+- Birds fly to the moon: Charles Morton, 17th century: MP, HT, NK. Year of the text differs between sources, so only the century is given
+- Flew back thousands of miles: CL (about 2,000), MP (about 3,000)
+- Clue to migration, "oldest evidence of long-distance bird migration": UR; also AU, PW, MF. AU adds it did not change minds overnight. The film says "carried the answer", not that it settled the matter alone
+- About 25 recorded: AO, MF, W. "Pfeilstorch" means arrow stork: MF, AP, CL
+- On display, stuffed, spear in place, University of Rostock: UR, AU, AO, PW, MF
+- Illustrations, not records: the faces and clothes, the hunter holding the spear (it stayed in the bird), the angle of the spear, the exact flight route and starting point, the look of the museum case, 1822 storks on a thatched roof
