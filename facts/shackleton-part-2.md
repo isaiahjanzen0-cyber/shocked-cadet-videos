@@ -1,0 +1,16 @@
+# Shackleton's Endurance, part 2: the ice breaks the ship (October 1915 to 2022)
+Sources: [Shackleton, South, chapter 4](https://standardebooks.org/ebooks/ernest-shackleton/south/text/chapter-4) (S4) and [chapter 5](https://standardebooks.org/ebooks/ernest-shackleton/south/text/chapter-5) (S5), [Frank Hurley's diary, 26-27 Oct 1915, State Library of NSW](https://www.sl.nsw.gov.au/node/60811) (HD), [State Library of NSW, the expedition](https://www.sl.nsw.gov.au/node/60786) (NSW), [State Library of NSW, Hurley's plates](https://www.sl.nsw.gov.au/node/60721) (NSW2), [Polar Record, "Why did Endurance sink?"](https://www.cambridge.org/core/journals/polar-record/article/why-did-endurance-sink/6CC2C2D56087035A94DEB50930B81980) (PR), [Royal Geographical Society](https://www.rgs.org/media/a5bf5aph/part4abandonship.pdf) (RGS), [Australian Antarctic Program](https://www.antarctica.gov.au/about-antarctica/history/people/frank-hurley/) (AAP), [Royal Collection Trust](https://www.rct.uk/collection/themes/exhibitions/the-heart-of-the-great-alone/the-queens-gallery-buckingham-palace/the-death-of-the-endurance-1915) (RCT), [ExplorersWeb](https://explorersweb.com/a-dirge-for-the-ship-endurance-october-1-26-1915-2015-10-26-19472/) (EW, quotes South), [History.com](https://www.history.com/articles/shackleton-endurance-survival) (H), [AMNH](https://www.amnh.org/exhibitions/shackleton/the-expedition) (AM), [Endurance22](https://endurance22.org/endurance-is-found) (E22), [Wikipedia](https://en.wikipedia.org/wiki/Endurance_(1912_ship)) (W)
+- Emperor penguins came while the ice was crushing the ship, 26 October 1915: HD ("Six Emperor penguins watch the crushing of the ship"), S4 and EW (eight). The number differs, so the film gives none
+- Their cries sounded like a dirge for the ship: Shackleton's own words in South, quoted by EW. The film says "Shackleton wrote" and puts "dirge" in plain words, "funeral song"
+- Stuck in the ice since 18 January 1915, so nine months by October: RGS, PR; W
+- Heeled over to about 30 degrees on 18 October, to port: S4 (30), PR (almost 30), EW. She came upright again that evening: PR. Seen from the bow, port is on the right
+- Leak from 24 October, pumps worked in shifts day and night: NSW, PR, EW
+- 27 October: rudder and stern-post torn off, decks broke upward, water poured in, order to abandon ship: NSW, PR, H. RCT dates the last order to the 26th; the others say the 27th
+- 28 men: AM, H (part 1)
+- Hurley dived into the flooded wreck for his plates: AAP, RGS (8 November); taken from icy water inside the wreck: NSW2
+- 120 glass plates kept, about 400 smashed: AAP, NSW2. RCT: 120 kept out of over 500. Reason, too little room in the boats: NSW2; too heavy: RCT. The film draws 520 plates, 120 of them coloured
+- Sank 21 November 1915, bow first with the stern in the air: S5, W; date also PR, RGS, RCT
+- Found in 2022 (5 March) at 3,008 metres: E22, W. About four miles from Captain Worsley's recorded position: E22
+- Name still readable on the stern: E22, W
+- Part 3 tease, the ice under the camp breaks up: NSW (boats launched 9 April 1916)
+- Illustrations, not records: the look of the pump, the lamp, the crates, the diver's clothes, the photo on the plate, the men's places on the ice, the shape of the underwater vehicle , and the star and railing on the stern
