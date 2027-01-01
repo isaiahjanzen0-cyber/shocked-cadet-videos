@@ -1,0 +1,15 @@
+# Shackleton's Endurance, part 4: the James Caird to South Georgia (April 24 to May 10, 1916)
+Sources: [Shackleton, South, chapter 9](https://standardebooks.org/ebooks/ernest-shackleton/south/text/chapter-9) (S9), [South, chapter 10](https://standardebooks.org/ebooks/ernest-shackleton/south/text/chapter-10) (S10), [Southern Wooden Boat Sailing](https://southernwoodenboatsailing.com/news/hold-on-its-got-us) (SW), [Weatherwatch, via inkl](https://www.inkl.com/news/weatherwatch-shackleton-in-an-open-boat-faces-a-cape-horn-roller) (WW), [Anchorage Daily News](https://www.adn.com/article/20160424/hopeless-situation-time-get-your-knees-and-pray-shackelton) (ADN), [James Caird Society](https://jamescairdsociety.com/voyage-of-james-caird) (JCS), [Shackleton.com](https://shackleton.com/blogs/articles/james-caird-cross-the-southern-ocean) (SC), [Wikipedia, James Caird](https://en.wikipedia.org/wiki/James_Caird_(boat)) (W), [Maritime Executive](https://maritime-executive.com/features/1916-the-greatest-boat-journey-ever-made) (ME), [Oceanwide Expeditions](https://oceanwide-expeditions.com/blog/an-antarctic-voyage-unlike-any-other-the-unbelievable-exploits-of-the-james-caird) (OW), [Australian National Maritime Museum](https://www.sea.museum/2015/04/24/james-caird-into-the-southern-oceans-shackletons-carpenters-view) (MM), [phys.org on Worsley](https://phys.org/news/2022-03-captain-frank-worsley-shackleton-gifted.pdf) (P), [New Zealand Antarctic Heritage Trust](https://nzaht.org/?p=5171) (NZ)
+- Shackleton took the wave's crest for a line of clear sky: S9, WW, SW. Midnight, 5 May 1916: WW (S9: the eleventh day)
+- The biggest he had seen in 26 years at sea: his own words, S9, quoted in SW
+- 22 men stayed on Elephant Island: OW, ADN. Six sailed: S9, JCS, W, OW. Names: S9, JCS, W
+- About 800 miles: JCS, ME, W (810)
+- Wooden lifeboat, 22.5 feet: W, OW. Deck of sledge runners, box lids and canvas: S9, ADN (W, MM: wood and canvas)
+- Ice: about a foot thick ADN, SC (JCS says 15 inches). Men crawled out to chip it off, the boat was foundering: S9, SW, W
+- Four sun sights in the voyage: JCS, ME, P, SW, ADN ("two weeks"). W describes only three. The dates differ, so the film gives none
+- The wave left the boat half full and they bailed for their lives: S9, SW, SC
+- Land sighted 8 May: S9, JCS, ADN. Then a hurricane that held them off: S9, JCS, W, SC, OW (two days)
+- Ashore 10 May, two days later: JCS, W, ME, ADN, OW. The whaling stations were on the other side: S9, ME, NZ
+- Nobody had crossed the island: S9 (no one had gone more than a mile inland), NZ (first crossing)
+- Description only. Sealed with oil paint, lamp wick and seal blood: W; canvas frozen stiff and thawed over a blubber stove: S9 (left out of the description, one source each). Water ran short: S9, ADN. Three men cross in part 5: S10, NZ
+- Illustrations, not records: faces, clothes, the orange stripe, sail shape, the men's places in the boat, the wave's shape, the look of the island and the whaling station; the island on the map is drawn larger than life
